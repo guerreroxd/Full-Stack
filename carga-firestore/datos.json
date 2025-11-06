@@ -1,0 +1,38 @@
+[
+  {
+    "almacenes": {
+      "productoId": "p001",
+      "sku": "RTX5070",
+      "bogota_stock": 10,
+      "totalDisponible": 25,
+      "bogota_actualizado": "2025-10-15T09:00:00Z"
+    }
+  },
+  {
+    "almacenes": {
+      "productoId": "p002",
+      "sku": "CPU-I9K",
+      "bogota_stock": 50,
+      "totalDisponible": 150,
+      "bogota_actualizado": "2025-10-15T09:01:00Z"
+    }
+  },
+  {
+    "almacenes": {
+      "productoId": "p003",
+      "sku": "RAM-32GB",
+      "bogota_stock": 200,
+      "totalDisponible": 200,
+      "bogota_actualizado": "2025-10-15T09:02:00Z"
+    }
+  },
+  {
+    "almacenes": {
+      "productoId": "p004",
+      "sku": "SSD-2TB-NVME",
+      "bogota_stock": 150,
+      "totalDisponible": 300,
+      "bogota_actualizado": "2025-10-15T09:03:00Z"
+    }
+  }
+]
